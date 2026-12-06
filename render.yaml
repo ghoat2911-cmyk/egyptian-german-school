@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: egyptian-german-school
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: EGS_PRODUCTION
+        value: "1"
+      - key: EGS_HOST
+        value: 0.0.0.0
+      - key: EGS_ADMIN_EMAIL
+        value: admin@egs.edu.eg
+      # Render will ask for this value when you create the Blueprint.
+      # Choose a strong password (12+ characters) and keep it safe.
+      - key: EGS_ADMIN_PASSWORD
+        sync: false
+
+    # ---------------------------------------------------------------------
+    # PERSISTENT DATA (recommended for real school use)
+    # The free plan has an ephemeral disk: accounts and posts reset when the
+    # service restarts. To keep data, change the plan to "starter" and
+    # uncomment the disk block below.
+    #
+    # plan: starter
+    # disk:
+    #   name: egs-data
+    #   mountPath: /app/data
+    #   sizeGB: 1
+    # ---------------------------------------------------------------------

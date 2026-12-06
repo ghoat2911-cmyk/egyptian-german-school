@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 184" role="img" aria-label="Egyptian German School crest">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7A8C"/>
+      <stop offset=".45" stop-color="#C8102E"/>
+      <stop offset="1" stop-color="#9E0B24"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2=".4" y2="1">
+      <stop offset="0" stop-color="#123A7B"/>
+      <stop offset="1" stop-color="#0A1C3D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".1" r=".9">
+      <stop offset="0" stop-color="#F3B6C0" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#F3B6C0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M80 4 154 26v70c0 46-33 73-74 84C39 169 6 142 6 96V26Z" fill="url(#ink)" stroke="url(#gold)" stroke-width="5"/>
+  <path d="M80 7 151 28v68c0 44-31 70-71 81C40 166 9 140 9 96V28Z" fill="url(#glow)"/>
+  <path d="M80 17 143 36v60c0 38-27 60-63 71-36-11-63-33-63-71V36Z" fill="none" stroke="#C8102E" stroke-opacity=".38" stroke-width="1.4"/>
+  <g fill="url(#gold)">
+    <path d="M80 33l4.6 12.8L97 50l-12.4 4.2L80 67l-4.6-12.8L63 50l12.4-4.2z"/>
+    <circle cx="80" cy="50" r="2.6" fill="#0A1C3D"/>
+  </g>
+  <text x="80" y="101" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="31" font-weight="700" fill="url(#gold)" letter-spacing="3">EGS</text>
+  <g>
+    <rect x="43" y="114" width="74" height="9.5" rx="3" fill="#0A1C3D"/>
+    <rect x="43" y="125.5" width="74" height="9.5" rx="3" fill="#C8102E"/>
+    <rect x="43" y="137" width="74" height="9.5" rx="3" fill="#1B4B9B"/>
+  </g>
+  <text x="80" y="160" text-anchor="middle" font-family="Georgia, serif" font-size="7.4"
+        fill="#C8102E" letter-spacing="2.1">CAIRO · EGYPT</text>
+</svg>

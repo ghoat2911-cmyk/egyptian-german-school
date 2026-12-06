@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+data/
+.git/
+.gitignore
+.venv/
+venv/
+*.zip
+*.log
+.env
+README.md
+start.bat
